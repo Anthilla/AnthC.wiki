@@ -2,9 +2,11 @@ This page contains all the info relevant to the Anthilla Controller Board (AnthC
 
 Other content such as Marketing material, you will find them in the gallery
 
-Inline-style: 
-![AnthillaC Top View](img/AnthC-M2-R4_Top.png "AnthillaC Top View")
+1. What is the AnthC Board
+2. For who is the AnthC Board
+3. Where to get an AnthC Board
 
-Inline-style: 
-![AnthillaC Bottom View](img/AnthC-M2-R4_Bottom.png "AnthillaC Bottom View")
 
+## What is the AnthC Board
+## For who is the AnthC Board
+## Where to get an AnthC Board
