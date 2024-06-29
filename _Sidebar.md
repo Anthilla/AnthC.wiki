@@ -1,8 +1,8 @@
-Introduction
-* [[Getting a Board]]
+* Information
+  * [[Getting a Board]]
   * [[Datasheet]]
-  * [[First steps]]
-  * First steps
+  * [[Mechanics]]
+  * [[Software]]
 * [[Marketing]]
 * [[FAQ]]
 * [[Troubleshooting]]
