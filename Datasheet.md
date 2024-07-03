@@ -103,11 +103,15 @@ The board has four connectors
 # Specifications
 ## Electrical Specifications
 ### Power
+The board can be divided into two power zones:
+- *Low-voltage:* everything supplied by 5V and 3.3V.
+- *High-voltage:* the power supply, in charge of generating the low-voltage levels from an external power supply.
 The board AnthC can be supplied in different ways:
 
 - **Main power supply**
+A voltage between 7V and 28V through the connector J5 can supply the board.
 - **USB Connector**
-- **Low power area**
+A voltage between A and B (tbd) through the USB connector will supply the low-voltage area of the board.
 - **Battery**
 
 ## Hardware details
