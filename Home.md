@@ -22,6 +22,6 @@ Other content such as Marketing material, you will find them in the gallery
 
 ## For who is the AnthC Board
 The AnthC board is for Hardware Developers, integrators and Software developers who want to accelerate the development of new IoT applications. The board eliminates common challenges such as Hardware problems or extra PCB respins.
-## Where to get an AnthC Board
-<a href="mailto:projects@anthilla.com"> Send us an email </a>
+## How to get an AnthC Board
+We are currently working on expanding our distribution channels. Please, <a href="mailto:projects@anthilla.com"> Send us an email </a>.
 

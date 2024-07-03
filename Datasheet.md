@@ -102,17 +102,21 @@ The board has four connectors
 
 # Specifications
 ## Electrical Specifications
-### Power
+## Power
 The board can be divided into two power zones:
 - *Low-voltage:* everything supplied by 5V and 3.3V.
-- *High-voltage:* the power supply, in charge of generating the low-voltage levels from an external power supply.
+- *Main-voltage:* the power supply, in charge of generating the low-voltage levels from an external power supply.
 The board AnthC can be supplied in different ways:
 
 - **Main power supply**
 A voltage between 7V and 28V through the connector J5 can supply the board.
-- **USB Connector**
-A voltage between A and B (tbd) through the USB connector will supply the low-voltage area of the board.
+- **USB Power**
+A USB connection the low-voltage area of the board.
 - **Battery**
+The board can be powered with a Single Cell LiPo battery of 3.7 V
+
+### Battery Charging
+The battery will be charged anytime the 5V area is powered. Then, it can be charged through the USB connector or through the main power connection. The battery voltage level can be measured on the pin IO15 of the microcontroller.
 
 ## Hardware details
 ### Microcontroller
@@ -148,4 +152,3 @@ https://certification.oshwa.org/it000013.html
 The board M2-R4 got the Open Source Hardware Certification under the UID IT000014
 
 https://certification.oshwa.org/it000014.html
-
